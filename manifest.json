@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "SOCS Calendar to Gemini Request",
+  "version": "1.0",
+  "description": "Copies HTML content from a specific XPath on a designated webpage when the extension icon is clicked. It then prepares a request for a competent LLM to preocess into ICS text format that you can save to a .ics txt file and import into your Google Calendar",
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "action": {
+    "default_title": "Click to copy and prepare"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}
